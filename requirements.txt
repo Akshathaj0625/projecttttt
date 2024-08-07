@@ -1,0 +1,7 @@
+chardet
+streamlit
+nltk
+scikit-learn
+pandas
+numpy
+imaplib2
